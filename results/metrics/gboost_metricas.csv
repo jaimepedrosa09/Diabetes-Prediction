@@ -1,0 +1,3 @@
+Modelo,ROC AUC entrenamiento,ROC AUC validación,Exactitud validación
+XGBoost base,0.74786,0.72344,0.68319
+XGBoost ajustado,0.74333,0.72734,0.68545

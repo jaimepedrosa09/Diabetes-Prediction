@@ -3,7 +3,6 @@
 .venv/
 __pycache__/
 
-# Los datos de Kaggle no se versionan por defecto
-data/raw/*.csv
+# Los datos procesados no se versionan por defecto
 data/processed/*
 !data/processed/.gitkeep

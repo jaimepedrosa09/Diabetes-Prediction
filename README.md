@@ -1,6 +1,6 @@
 # Diabetes Prediction Challenge
 
-Proyecto grupal de *machine learning* basado en la competición [Diabetes Prediction Challenge](https://www.kaggle.com/competitions/playground-series-s5e12) de Kaggle.
+Proyecto grupal de _machine learning_ basado en la competición [Diabetes Prediction Challenge](https://www.kaggle.com/competitions/playground-series-s5e12) de Kaggle.
 
 ## Objetivo
 
@@ -22,8 +22,8 @@ diabetes_prediction_challenge/
 ├── notebooks/
 │   ├── 01_eda_preparacion_datos.ipynb
 │   ├── 02_regresion_logistica.ipynb
-│   ├── 03_random_forest.ipynb
-│   ├── 04_xgboost.ipynb
+│   ├── 03_xgboost.ipynb
+│   ├── 04_random_forest.ipynb
 │   └── plantillas/
 │       └── plantilla_modelo.ipynb
 ├── results/
@@ -62,23 +62,23 @@ Los notebooks deben abrirse desde la carpeta `notebooks/` y ejecutarse en este o
 
 1. `01_eda_preparacion_datos.ipynb`: carga, revisión, análisis exploratorio y definición del preprocesamiento.
 2. `02_regresion_logistica.ipynb`: modelo lineal de referencia y ajuste de hiperparámetros.
-3. `03_random_forest.ipynb`: modelo basado en conjuntos de árboles.
-4. `04_xgboost.ipynb`: modelo de *gradient boosting* y ajuste de hiperparámetros.
+3. `03_xgboost.ipynb`: modelo de _gradient boosting_ y ajuste de hiperparámetros.
+4. `04_random_forest.ipynb`: modelo basado en conjuntos de árboles.
 
 La plantilla de `notebooks/plantillas/` puede utilizarse como punto de partida para añadir otros modelos, pero no forma parte de la ejecución principal.
 
 ## Metodología común
 
-Para que la comparación sea coherente, los modelos utilizan una semilla fija (`random_state = 42`) y una división estratificada de entrenamiento y validación. El preprocesamiento se incluye dentro de cada `Pipeline`: las variables numéricas se escalan cuando el modelo lo requiere, las categóricas se codifican con *one-hot encoding* y las variables binarias se conservan.
+Para que la comparación sea coherente, los modelos utilizan una semilla fija (`random_state = 42`) y una división estratificada de entrenamiento y validación. El preprocesamiento se incluye dentro de cada `Pipeline`: las variables numéricas se escalan cuando el modelo lo requiere, las categóricas se codifican con _one-hot encoding_ y las variables binarias se conservan.
 
 ## Resultados de validación
 
-| Modelo | ROC AUC |
-|---|---:|
-| Regresión logística | 0,69694 |
-| Random Forest | 0,70818 |
-| XGBoost base | 0,72344 |
-| XGBoost ajustado | **0,72734** |
+| Modelo              |     ROC AUC |
+| ------------------- | ----------: |
+| Regresión logística |     0,69694 |
+| Random Forest       |     0,70818 |
+| XGBoost base        |     0,72344 |
+| XGBoost ajustado    | **0,72734** |
 
 El modelo XGBoost ajustado obtuvo el mejor resultado de validación. Los detalles de cada experimento se encuentran en `results/metrics/` y sus gráficos en `results/figures/`.
 

@@ -6,3 +6,4 @@ __pycache__/
 # Los datos procesados no se versionan por defecto
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/README.md

@@ -8,6 +8,10 @@ El objetivo es predecir la probabilidad de que una persona tenga diabetes a part
 
 El conjunto de entrenamiento contiene 700.000 registros y 26 columnas. El conjunto de test contiene 300.000 registros y 25 columnas, ya que no incluye la variable objetivo.
 
+## Informe técnico
+
+El informe técnico del proyecto está en 'Informe técnico ML challenge.pdf'. Recoge el contexto del problema, la descripción del dataset, la metodología, los tres modelos con su justificación, los resultados, las conclusiones y el reparto de las tareas del equipo. No incluye código: las referencias apuntan a los notebooks de 'notebooks/' y a los resultados de 'results/'.
+
 ## Estructura del proyecto
 
 ```text
